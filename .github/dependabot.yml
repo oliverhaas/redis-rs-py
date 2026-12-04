@@ -25,7 +25,7 @@ updates:
         dependency-type: "production"
 
   - package-ecosystem: "cargo"
-    directory: "/crates/redis-rs-py-driver"
+    directory: "/"
     schedule:
       interval: "weekly"
       day: "monday"
