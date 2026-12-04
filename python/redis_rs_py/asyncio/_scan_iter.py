@@ -10,7 +10,7 @@ from typing import TYPE_CHECKING
 if TYPE_CHECKING:
     from collections.abc import AsyncIterator
 
-    from redis_rs_py._driver.asyncio import Redis  # ty: ignore[unresolved-import]
+    from redis_rs_py._driver.asyncio import Redis  # ty: ignore[import-not-found]
 
 
 async def scan_iter_async(

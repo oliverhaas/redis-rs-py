@@ -4,6 +4,6 @@ Re-exports the Rust pyclasses registered on `_driver.asyncio.cluster`.
 """
 
 import redis_rs_py._driver  # noqa: F401
-from redis_rs_py._driver.asyncio.cluster import AsyncRedisCluster  # ty: ignore[unresolved-import]
+from redis_rs_py._driver.asyncio.cluster import AsyncRedisCluster  # ty: ignore[import-not-found]
 
 __all__ = ["AsyncRedisCluster"]

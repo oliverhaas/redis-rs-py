@@ -3,7 +3,7 @@
 import sys
 
 import redis_rs_py._driver  # noqa: F401
-from redis_rs_py._driver.asyncio.sentinel import AsyncSentinel  # ty: ignore[unresolved-import]
+from redis_rs_py._driver.asyncio.sentinel import AsyncSentinel  # ty: ignore[import-not-found]
 
 # Redis-py compatibility alias.
 Sentinel = AsyncSentinel

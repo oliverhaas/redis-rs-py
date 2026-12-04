@@ -43,8 +43,8 @@ from redis_rs_py.exceptions import (
 # here so users get `redis.scan_iter(...)` and `redis.scan_iter_async(...)`
 # without an extra import step. (See _scan_iter.py for why these can't
 # be Rust pyclass methods.)
-Redis.scan_iter = _scan_iter  # type: ignore[attr-defined]  # ty: ignore[unresolved-attribute]
-Redis.scan_iter_async = _scan_iter_async  # type: ignore[attr-defined]  # ty: ignore[unresolved-attribute]
+Redis.scan_iter = _scan_iter  # type: ignore[attr-defined]  # ty: ignore[missing-attribute]
+Redis.scan_iter_async = _scan_iter_async  # type: ignore[attr-defined]  # ty: ignore[missing-attribute]
 
 __all__ = [
     "AskError",
