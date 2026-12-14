@@ -73,7 +73,7 @@ jobs:
           ref: ${{ inputs.ref || github.ref }}
 
       - name: Build wheels
-        uses: pypa/cibuildwheel@v4.3
+        uses: pypa/cibuildwheel@v4.4
         env:
           CIBW_BUILD: ${{ matrix.cibw_build }}
           CIBW_ARCHS: ${{ matrix.cibw_archs }}
